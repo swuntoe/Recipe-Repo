@@ -351,7 +351,7 @@
         "items": [
           {
             "name": "冷凍芒果塊",
-            "amount": 250,
+            "amount": 500,
             "unit": "g"
           },
           {
@@ -366,7 +366,7 @@
           },
           {
             "name": "吉利丁片",
-            "amount": 5,
+            "amount": 9,
             "unit": "片"
           },
           {
